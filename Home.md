@@ -1,1 +1,1 @@
-Welcome to the crutter wiki!
+Welcome to the rust-animation wiki!
